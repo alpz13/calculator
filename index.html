@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator">
+    <h1>Calculator</h1>
+    <div class="field">
+      <label for="operand-a">First number</label>
+      <input type="text" id="operand-a" inputmode="numeric" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="operand-b">Second number</label>
+      <input type="text" id="operand-b" inputmode="numeric" autocomplete="off">
+    </div>
+    <div class="actions">
+      <button type="button" id="add-btn">Add</button>
+      <button type="button" id="subtract-btn">Subtract</button>
+    </div>
+    <div class="result" id="result" role="status"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
